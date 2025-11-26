@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EliteShop - Boutique en Ligne</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ==================== HEADER ==================== -->
+    <header>
+        <div class="header-container">
+            <a href="#" class="logo">ARENShop</a>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <nav id="mainNav">
+                <a href="#accueil">Accueil</a>
+                <a href="#produits">Produits</a>
+                <a href="#apropos">À propos</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" id="accueil">
+        <div class="hero-content">
+            <h1>Découvrez notre collection exclusive</h1>
+            <p>Les meilleurs produits sélectionnés pour vous. Qualité premium, livraison rapide et service client exceptionnel.</p>
+            <a href="#produits" class="cta-button">Voir les produits</a>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION PRODUITS ==================== -->
+    <section class="products-section" id="produits">
+        <h2 class="section-title">Nos Produits Vedettes</h2>
+        <div class="products-grid">
+            <!-- Produit 1 -->
+            <div class="product-card">
+                <div class="product-image">📱</div>
+                <div class="product-info">
+                    <h3 class="product-name">Smartphone Pro X</h3>
+                    <p class="product-description">Dernier modèle avec appareil photo 108MP, écran OLED 6.7" et processeur ultra-rapide. Expérience mobile ultime.</p>
+                    <div class="product-price">899€</div>
+                    <button class="buy-button" onclick="acheter('Smartphone Pro X')">Acheter maintenant</button>
+                </div>
+            </div>
+
+            <!-- Produit 2 -->
+            <div class="product-card">
+                <div class="product-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">💻</div>
+                <div class="product-info">
+                    <h3 class="product-name">Laptop Ultra</h3>
+                    <p class="product-description">Ordinateur portable haute performance avec 16GB RAM, SSD 512GB et autonomie de 12h. Parfait pour le travail et les loisirs.</p>
+                    <div class="product-price">1299€</div>
+                    <button class="buy-button" onclick="acheter('Laptop Ultra')">Acheter maintenant</button>
+                </div>
+            </div>
+
+            <!-- Produit 3 -->
+            <div class="product-card">
+                <div class="product-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">🎧</div>
+                <div class="product-info">
+                    <h3 class="product-name">Écouteurs Premium</h3>
+                    <p class="product-description">Réduction de bruit active, son haute-fidélité et confort exceptionnel. Profitez de votre musique comme jamais auparavant.</p>
+                    <div class="product-price">249€</div>
+                    <button class="buy-button" onclick="acheter('Écouteurs Premium')">Acheter maintenant</button>
+                </div>
+            </div>
+
+            <!-- Produit 4 -->
+            <div class="product-card">
+                <div class="product-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">⌚</div>
+                <div class="product-info">
+                    <h3 class="product-name">Montre Connectée</h3>
+                    <p class="product-description">Suivi santé complet, GPS intégré et résistante à l'eau. Votre partenaire bien-être au quotidien avec plus de 100 sports.</p>
+                    <div class="product-price">399€</div>
+                    <button class="buy-button" onclick="acheter('Montre Connectée')">Acheter maintenant</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>À propos</h3>
+                <p>EliteShop est votre destination pour les produits technologiques premium. Nous sélectionnons uniquement les meilleurs produits pour vous garantir qualité et satisfaction.</p>
+                <div class="social-links">
+                    <a href="#" title="Facebook">📘</a>
+                    <a href="#" title="Twitter">🐦</a>
+                    <a href="#" title="Instagram">📷</a>
+                    <a href="#" title="LinkedIn">💼</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Liens utiles</h3>
+                <ul>
+                    <li><a href="#">Conditions générales</a></li>
+                    <li><a href="#">Politique de confidentialité</a></li>
+                    <li><a href="#">Livraison et retours</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Service client</h3>
+                <ul>
+                    <li><a href="#">Nous contacter</a></li>
+                    <li><a href="#">Suivi de commande</a></li>
+                    <li><a href="#">Programme fidélité</a></li>
+                    <li><a href="#">Garanties</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li>📧 ambroisendiaye91@gmail.com</li>
+                    <li>📞 +221 77 875 28 04</li>
+                    <li>📍 POINT E</li>
+                    <li>🕐 Lun-Ven: 9h-18h</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 EliteShop. Tous droits réservés. Conception moderne et responsive.</p>
+        </div>
+    </footer>
+</body>
+</html>
